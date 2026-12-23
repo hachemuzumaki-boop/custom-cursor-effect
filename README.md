@@ -6,7 +6,7 @@ It's the cursor I use on [my portfolio](https://mohamed-hachem.netlify.app/). On
 
 ![The cursor moving over buttons and project tiles](preview.gif)
 
-**[Download the ZIP](https://github.com/hachemuzumaki-boop/custom-cursor-effect/raw/main/custom-cursor-effect.zip)**
+**[Try the live demo](https://hachemuzumaki-boop.github.io/custom-cursor-effect/)** · **[Download the ZIP](https://github.com/hachemuzumaki-boop/custom-cursor-effect/raw/main/custom-cursor-effect.zip)**
 
 ## Try it
 
